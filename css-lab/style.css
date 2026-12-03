@@ -85,6 +85,7 @@ h2,h3{
 }
 
 .sec{
+    text-align: left;
     color: darkgreen;
     font-size: 22px;
 }
@@ -107,3 +108,4 @@ h2,h3{
     color:red;
     text-decoration: underline;
 }
+
