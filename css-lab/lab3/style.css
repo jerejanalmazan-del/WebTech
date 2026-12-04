@@ -1,0 +1,35 @@
+.body{
+   background-color: yellow;
+   font-family: sans-serif;
+}
+
+.lab3{
+    color: darkblue;
+    font-size: 32px;
+    text-align: center;
+}
+
+.sec{
+    text-align: left;
+    color: darkgreen;
+    font-size: 22px;
+}
+
+.par3{
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.list{
+    line-height: 2;
+}
+
+.github{
+    color:blue;
+
+}
+
+.github:hover{
+    color:red;
+    text-decoration: underline;
+}
