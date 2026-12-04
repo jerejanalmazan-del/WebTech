@@ -1,0 +1,125 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(243, 225, 203);
+    margin: 0;
+}
+
+header{
+    background-color: black;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+nav{
+    background-color: rgb(24, 24, 24);
+    padding: 10px;
+}
+
+nav ul{
+    display:flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav a{
+    color: aqua;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: yellow;
+    text-decoration: underline double;
+
+}
+
+main{
+    width: 85%;
+    max-width: 1200px;
+    margin: 20px auto;
+
+}
+
+section{
+    background-color: white;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+section h2{
+    color: #3887d6;
+}
+
+.img img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 3px solid #02386e;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    flex: 1 1 220px;
+    border: 2px solid #02386e;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: rgb(173, 197, 218);
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea{
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 3px;
+    resize: none;
+}
+
+button{
+    background-color: greenyellow;
+    color: gray;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+button:hover{
+    background-color: yellow;
+}
+
+footer{
+    background-color: #94c7f9;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px){
+    .card-container{
+        flex-direction: column;
+    }
+    nav ul{
+        flex-direction: column;
+    }
+}

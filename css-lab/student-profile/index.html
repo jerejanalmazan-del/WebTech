@@ -1,11 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <header>
+      <h1>Jeremiah Almazan</h1>
+      <p> A college student learning web development and programming</p>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="#HOME">Home</a></li>
+        <li><a href="#ABOUT">About</a></li>
+        <li><a href="#SKILLS">Skills</a></li>
+        <li><a href="#PROJECTS">Projects</a></li>
+        <li><a href="#CONTACT">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="HOME">
+        <h2>Welcome to My profile</h2>
+        <p>This is my student portfolio</p>
+      </section>
+
+      <section id="ABOUT">
+        <h2>About Me</h2>
+        <div class="img"><img src="images/profile.jpg" alt="MY PROFILE PICTURE" /></div>
+        <p>
+          Currently I am enrolled in the BSIT course and is very interested in
+          learning web development.
+        </p>
+      </section>
+
+      <section id="SKILLS">
+        <h2>SKILLS</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Java</li>
+          <li>SQL</li>
+          <li>Canva</li>
+        </ul>
+      </section>
+
+      <section id="PROJECTS">
+        <h2>My PROJECTS</h2>
+        <div class="card-container">
+          <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio website created using HTML and CSS</p>
+          </div>
+
+          <div class="card">
+            <h3>VETERINARY CLINIC DATABASE</h3>
+            <p>A database project designed using live sql and ERD's</p>
+          </div>
+
+          <div class="card">
+            <h3>JAVA RPG Game</h3>
+            <p>A text-based RPG game developed using Java OOP</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="CONTACT">
+        <h2>Contact Me</h2>
+
+        <form action="">
+            <label for="name">NAME : </label>
+            <input type="text" id="name" name="NAME" required />
+            
+            <label for="email">EMAIL : </label>
+            <input type="email" id="email" name="EMAIL" required />
+
+            <label for="message">MESSAGE : </label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit"> SEND </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jeremiah Almazan. </p>
+    </footer>
+  </body>
 </html>
