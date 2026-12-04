@@ -142,3 +142,32 @@ h2,h3{
 .card:nth-child(1){
     flex: 3;
 }
+
+.card-container{
+    display:flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card5{
+    flex: 1 1 220px;
+    max-width: 500px;
+    height: 920px; 
+    padding: 20px;
+    background-color: rgb(235, 209, 209);
+    border: 3px solid #dddddd;
+    border-radius: 8px;
+    border-color: rgb(255, 150, 4);
+}
+
+
+.link{
+    color: #444444;
+}
+
+.link:hover{
+    color: red;
+    text-decoration:underline dotted;
+}
